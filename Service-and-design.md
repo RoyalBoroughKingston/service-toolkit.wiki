@@ -14,3 +14,4 @@
 ## Manuals
 - [GOV.UK Service Toolkit](https://www.gov.uk/service-toolkit)
 - [Government Service Manual](https://www.gov.uk/service-manual)
+- [18F Guides](https://pages.18f.gov/guides/)
