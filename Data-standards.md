@@ -8,6 +8,7 @@
 ## GOV.UK
 - [Open standards for government](https://www.gov.uk/government/publications/open-standards-for-government) - Information about the open standards chosen for use in government technology.
 - [Registers](https://registers.cloudapps.digital/) - Registers are lists of information. Each register is the most reliable list of its kind. For example, the Foreign and Commonwealth Office’s (FCO’s) country register is the most accurate and up-to-date list of countries available.
+- [Standards Hub](https://standards.data.gov.uk/)
 
 ## International
 - [Open311](http://www.open311.org/) - A model for civic issue reporting and tracking
