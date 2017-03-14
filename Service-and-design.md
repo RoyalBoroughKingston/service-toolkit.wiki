@@ -15,3 +15,8 @@
 - [GOV.UK Service Toolkit](https://www.gov.uk/service-toolkit)
 - [Government Service Manual](https://www.gov.uk/service-manual)
 - [18F Guides](https://pages.18f.gov/guides/)
+
+## Other
+- [Technology Code of Practice](https://www.gov.uk/government/publications/technology-code-of-practice/technology-code-of-practice)
+- [Supplier Standard](https://www.gov.uk/government/consultations/supplier-standard-for-digital-and-technology-service-providers/supplier-standard-for-digital-and-technology-service-providers)
+- [Principles for Government as a Platform](https://governmentasaplatform.blog.gov.uk/2016/02/29/governmentasaplatform-foundations/)
